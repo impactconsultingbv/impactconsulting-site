@@ -1,0 +1,51 @@
+/* ImpACT Consulting – gedeelde huisstijl
+   Kleuren en maten overgenomen van de WordPress-site (december 2026). */
+:root{
+  --primary:#4f8070; --secondary:#5f5e5a; --contrast:#333; --base:#fff; --beige:#f6f5f1; --grey:#f6f6f6; --line:#abb8c3;
+  --fs-small:clamp(.875rem, .875rem + ((1vw - .2rem) * .227), 1rem);
+  --fs-medium:clamp(1rem, 1rem + ((1vw - .2rem) * .227), 1.125rem);
+  --fs-large:clamp(1.75rem, 1.75rem + ((1vw - .2rem) * .227), 1.875rem);
+  --fs-h1:clamp(1.463rem, 1.463rem + ((1vw - .2rem) * 1.74), 2.42rem);
+  --sp30:clamp(1.5rem, 5vw, 2rem);
+  --sp40:clamp(1.8rem, 1.8rem + ((1vw - .48rem) * 2.885), 3rem);
+  --content:980px;
+}
+*{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0;background:var(--base);color:var(--secondary);font-family:Inter,sans-serif;font-size:var(--fs-medium);line-height:1.6;overflow-x:clip}
+h1,h2,h3,h4,h5,h6{font-weight:400;line-height:1.2;margin:0;color:var(--contrast)}
+p{margin:0}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--content);margin-inline:auto;padding-inline:var(--sp30)}
+.in{padding-inline:var(--sp40)}
+.stack>*+*{margin-top:1.5rem}
+.sec{margin-top:calc(1.5rem + var(--gap,40px))}
+.eyebrow{color:var(--primary);font-size:var(--fs-medium);text-transform:uppercase}
+.btn{display:inline-block;background:var(--primary);color:#fff;text-decoration:none;border-radius:10px;font-size:clamp(.875rem, .875rem + ((1vw - .2rem) * .027), .89rem);padding:calc(.667em + 2px) calc(1.333em + 2px)}
+.btn:hover{background:var(--contrast)}
+main{padding-bottom:4rem}
+
+/* Kop met logo en menu */
+header{background:var(--primary);padding-inline:32px}
+header .bar{max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:58px}
+header .logo img{width:136px;height:auto}
+header nav{display:flex;gap:24px;font-size:var(--fs-small)}
+header nav a{color:#fff;text-decoration:none}
+header nav a:hover{text-decoration:underline}
+@media(max-width:600px){header{padding-inline:16px}header nav{gap:14px}header .logo img{width:110px}}
+
+/* Volle-breedte blok met foto en donkere laag */
+.cover{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.cover>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover::before{content:"";position:absolute;inset:0;background:#000;opacity:.5;z-index:1}
+.cover>.inner{position:relative;z-index:2;width:100%}
+
+/* Afsluitend blok 'Facing a sustainability change…' */
+.cta{background:var(--beige);border-radius:15px;padding-block:32px;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px;align-items:center}
+.cta h4{font-weight:700;font-size:clamp(1.25rem, 1.1rem + .6vw, 1.39rem)}
+.cta p{margin-top:24px}
+.cta .act{text-align:right}
+@media(max-width:600px){.cta{grid-template-columns:minmax(0,1fr)}.cta .act{text-align:left}}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

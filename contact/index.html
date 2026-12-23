@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact ImpACT Consulting | Sustainability change</title>
+<meta name="claude:search" content="Static copy of a consultancy website, Contact page. A short intro, a contact form with name, email, organization and message, and a LinkedIn link.">
+<meta name="description" content="Facing a sustainability-driven change challenge? Contact ImpACT Consulting to explore direction, stakeholder alignment and change that lasts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+.narrow{padding-inline:clamp(0px, 7vw, 72px)}
+.intro .k{color:var(--primary)}
+.intro h1{font-weight:600;font-size:clamp(1.6rem, 1.2rem + 1.6vw, 1.85rem);margin-top:1.5rem}
+.intro h1+p{margin-top:1.5rem}
+form{margin-top:1.5rem}
+form p{margin-top:1.2em}
+form label{display:block}
+form input[type=text],form input[type=email],form textarea{display:block;font:inherit;color:inherit;border:2px solid var(--primary);border-radius:5px;padding:10px;width:60%;margin-top:4px}
+form textarea{height:10em;resize:vertical}
+form button{background:var(--primary);color:#fff;border:0;border-radius:5px;padding:12px 15px;font:inherit;font-size:1em;cursor:pointer;transition:background-color .2s ease}
+form button:hover{background:var(--contrast)}
+#msg{margin-top:12px;font-size:var(--fs-small)}
+.rule{border:0;border-top:2px solid var(--primary);margin:2rem 0 0}
+.li{display:flex;gap:24px;align-items:center;margin-top:calc(1.5rem + 11px);padding-inline:calc(clamp(0px, 7vw, 72px) + var(--sp40));font-size:var(--fs-small)}
+.li svg{width:24px;fill:none;stroke:var(--secondary);stroke-width:1.5;flex:none}
+@media(max-width:600px){form input[type=text],form input[type=email],form textarea{width:100%}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="logo" href="../index.html" aria-label="ImpACT Consulting"><img src="../img/logo.webp" alt="ImpACT Consulting"></a>
+    <nav aria-label="Main menu">
+      <a href="../index.html">Home</a>
+      <a href="../about-us/index.html">About Us</a>
+      <a href="../experience/index.html">Experience</a>
+      <a href="index.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <section class="sec intro narrow" style="--gap:28px">
+    <p class="k">Let’s talk</p>
+    <h1>Discuss your sustainability-driven change challenge</h1>
+    <p>Whether you’re trying to set a direction, get stakeholders aligned, or build the ownership to make change stick, ImpACT Consulting can help you find the right way forward.</p>
+
+    <!-- Het formulier wordt later gekoppeld aan een verzenddienst (bijvoorbeeld Formspree). -->
+    <form id="contact" action="#" method="post">
+      <p><label for="f-name">Name</label><input id="f-name" type="text" name="name" maxlength="400"></p>
+      <p><label for="f-email">Email Address</label><input id="f-email" type="email" name="email" maxlength="400"></p>
+      <p><label for="f-org">Organization</label><input id="f-org" type="text" name="organization" maxlength="400"></p>
+      <p><label for="f-msg">What challenge are you facing?</label><textarea id="f-msg" name="message" maxlength="2000"></textarea></p>
+      <p><button type="submit">Send Message</button></p>
+      <p id="msg" role="status"></p>
+    </form>
+  </section>
+
+  <hr class="rule">
+  <div class="li">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 17V15C4.5 13.8954 5.39543 13 6.5 13H10.5C11.6046 13 12.5 13.8954 12.5 15V17M15 13H17.5C18.6046 13 19.5 13.8954 19.5 15V17M10.25 8.5C10.25 9.4665 9.4665 10.25 8.5 10.25C7.5335 10.25 6.75 9.4665 6.75 8.5C6.75 7.5335 7.5335 6.75 8.5 6.75C9.4665 6.75 10.25 7.5335 10.25 8.5ZM17.25 8.5C17.25 9.4665 16.4665 10.25 15.5 10.25C14.5335 10.25 13.75 9.4665 13.75 8.5C13.75 7.5335 14.5335 6.75 15.5 6.75C16.4665 6.75 17.25 7.5335 17.25 8.5Z"/></svg>
+    <a href="https://www.linkedin.com/in/marcelclement/">linkedin.com/in/marcelclement</a>
+  </div>
+</div>
+</main>
+
+<script>
+document.getElementById('contact').addEventListener('submit',e=>{
+  e.preventDefault();
+  document.getElementById('msg').textContent='This form is not connected yet. Please reach out via LinkedIn for now.';
+});
+</script>
+</body>
+</html>
